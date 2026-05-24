@@ -12,6 +12,7 @@
     "test": "atlas-test"
   },
   "dependencies": {
+    "@atlas/abi": "workspace:*",
     "@atlas/platform-core": "workspace:*"
   },
   "devDependencies": {
